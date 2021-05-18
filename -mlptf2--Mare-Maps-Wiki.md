@@ -1,1 +1,0 @@
-This wiki will contain some tips and guides on making the most out of your mares in your map.
