@@ -1,1 +1,1 @@
-This wiki will contain some tips and guides on making the most out of your mares in your map.
+This wiki will contain some tips and guides on making the most out of your mares in your map, as well some fun facts and secrets about existing maps.
