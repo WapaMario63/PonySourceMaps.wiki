@@ -59,7 +59,7 @@ _You cannot build in this area._
 ## cp_maresmakemehardassteel_b2
 
 ### Lyra's Stolen Oats Room
-On the bottom floor of Point E, there is a full ammo pack infront of a door, you can now pass through this door and fine Lyra with her stolen oats.
+On the bottom floor of Point E, there is a full ammo pack infront of a door, you can now pass through this door and find Lyra with her stolen oats.
 
 _You cannot build in this area._
 
