@@ -41,7 +41,7 @@ _This is for the updated version, old version had it very different._
 
 _You cannot build in this area._
 
-### Secret 2: Mater milkers ARG part 3: code 2
+### Secret 2: Mare milkers ARG part 3: code 2
 1. In third section blu spawn, there is a wall that you can go straight through.
 
 ### Secret 3: Sneed
