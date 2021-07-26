@@ -9,7 +9,7 @@ The map contains 3 secrets rooms, each opened consecutively. Here are the steps:
 ### Secret 1: Mare pool room
 1. Capture point
 2. Shoot the face of every poster in the map (and the top left Rainbow Dash photo), a green light will turn on.
-3. The Room will open with the message "You have unlocked the hot mare bathroom!" broadcasted to everyone. It is inside the red side's building.
+3. The Room will open with the message "You have unlocked the hot mare bath room!" broadcasted to everyone. It is inside the red side's building.
 
 ### Secret 2: Mare Milkers ARG starting point
 1. There are 4 small buttons scattered inside the the first secret room, pressing them will show progress and play the plague sound from mannpower.
