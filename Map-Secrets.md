@@ -27,13 +27,30 @@ Each side has a hidden mare in the same location. They hide in the balcony behin
 
 _You cannot build in this area._
 
-## pl_marewater_b4
+## pl_marewater_b6
 
 ### Mare Milkers ARG part 2
-1. Use the information provided from koth_appleacres's second secret to open this secret.
-2. The door is located at the second floor of next to the third point.
+1. Go through the door at the second floor that is next to the third point.
+2. You will get kicked out and killed after 8 seconds of being inside.
 
-## cp_marebowl_b2c
+You can only go here once per round.
+_You cannot build in this area._
+
+### "I LOVE THEM!"
+One of the old buttons from the previous version has been repurposed for this secret, this one being the one on the barrel with a milk bottle. Pressing this button will spawn four dancing lyras nearby and the line "I LOVE THEM!" will play. The line plays for the entire server the first time.
+
+### :berrycute:
+One of the old buttons from the previous version has been repurposed for this secret, this one being the beer bottle where Berry Punch is at. Pressing this button will turn on a light giving a better look at the mare and show some text.
+
+### Mare Stare room
+One of the old buttons from the previous version has been repurposed for this secret, this one is the fake wall button. Pressing this button will close to it will teleport you to a room exactly like the one you are in, but with both doorways walled in with Colgate's mare stare and Colgate herself with you, telling you about that the server demands map purity (no meme maps, no "gameplay changing" secrets that could have been ignored later on, etc.). You'll be back on the main map after 10 seconds, with the button replaced with a mare stare. 
+
+You can only go here once per round.
+
+### The FlutterMissing mare stare number keys
+The soon to come FlutterMissing v2.0 (The Godot Port), it has a secret room with the mare stare, asking you for 5 keys, these are found in different parts of the map. This secret room gives you hints where you can find them. The contents of the room after it are unknown.
+
+## cp_marebowl_b2c 
 _This is for the updated version, old version had it very different._
 ### Secret 1: Mare milkers ARG part 3: code 1 and Dumpster Glimmer
 1. Just walk forward toward the tunnel engineers usually build in on blu.
@@ -79,6 +96,12 @@ In the hallways connecting points A and C there is a door that when touched lead
 _You cannot build in this area._
 
 # Old Versions
+
+## pl_marewater_b4 and b5
+
+### Mare Milkers ARG part 2
+1. Use the information provided from koth_appleacres's second secret to open this secret.
+2. The door is located at the second floor of next to the third point.
 
 ## cp_marebowl_b1a
 
