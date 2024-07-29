@@ -28,7 +28,7 @@ You now have all the tools installed, though I'd also advice getting [Hammer++](
 ## Issues
 
 ### Permafreezes
-If interacting with the 2D view or resizing brushes in the 3D view cause a permafreeze, try using Proton GE or Wine GE, an older version of it. I found that ProtonGE 7.41 and Lutris-GE-Proton 7.24 keeps it most stable.
+If interacting with the 2D view or resizing brushes in the 3D view cause a permafreeze, try using Proton GE or Wine GE, an older version of it. I found that ProtonGE 7.41 and Lutris-GE-Proton 7.24 run best.
 
 Installing Proton-GE on steam:
 1. Download Proton-GE 7.41: https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton7-41
@@ -41,11 +41,13 @@ Installing Proton-GE on Lutris:
 2. Select Install Lutris-GE-Proton-7-24 (or lutris-ge-lol-7.14)
 3. Configure your Hammer entry to use Lutris-GE-Proton-7-24 as the wine version in the runner options.
 
+### Doesn't Run
+If you don't already have `protontricks` and `winetricks` installed go into your package manager of your distro and do so.
 
-### It doesn't run at all
-If you don't already have `protontricks` installed go into your package manager of your distro and do so.
-
-If you already have it installed, open it and select the Non-Steam shortcut of hammer you created. Select default wineprefix then "Install a Windows DLL or component". Install the following as taken from a [TF2Maps thread](https://tf2maps.net/threads/how-to-install-the-hammer-editor-on-linux.42473/):
+1. If you used Steam: Open it and select the Non-Steam shortcut of hammer you created. If you used Lutris: Next to the play button there is a wine button, click that and select Winetricks.
+2. Select default wineprefix then "Install a Windows DLL or component".
+3. Install the following as taken from a [TF2Maps thread](https://tf2maps.net/threads/how-to-install-the-hammer-editor-on-linux.42473/):
 ```
 dotnet20, dotnet48, vcrun2003, vcrun2005, vcrun2008, vcrun2010, vcrun2012, vcrun2013, vcrun2015
 ```
+4. Hope to Celestia it runs this time.
