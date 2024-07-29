@@ -51,3 +51,31 @@ If you don't already have `protontricks` and `winetricks` installed go into your
 dotnet20, dotnet48, vcrun2003, vcrun2005, vcrun2008, vcrun2010, vcrun2012, vcrun2013, vcrun2015
 ```
 4. Hope to Celestia it runs this time.
+
+## Map Compiling
+
+You can compile your map within hammer just fine, however, for publishing, switch to expert mode and switch to the "LDR + HDR Full Compile -final" preset. Disable running the game from it since that won't do anything, you'll have to open TF2 manually yourself.
+
+_Note: A tool similar to CompilePal is currently being developed that works natively on Linux that will make this process just as easy as using CompilePal. This includes asset packing so it will make the guide below unnecessary._
+
+### Packing Assets
+
+If you have a bunch of custom assets in your map (you will because you put mares in it, right anon?), you need to pack them and to do so it requires use of `bspzip`, which it needs a file that lists every single asset used to be packed, which is tedious. Luckily, there is this terminal tool that will detect custom assets in your compiled map and write it all for you! Download it here: https://github.com/WapaMario63/Mares-BSP-Asset-Detector/releases/tag/v0.1.1
+
+Steps for packing map assets:
+1. Have dotnet 6.0+ installed so check your distro's package manager if you haven't already.
+2. Run the tool you downloaded:
+```
+$ ./assetdetector <your map bsp> <your TF2 game folder>
+```
+3. It will spit out a file named `detected_assets.txt`. You can move this somewhere in your TF2 folder if you want and rename it.
+4. Run in wine `bspzip.exe` with these parameters:
+```
+$ wine bspzip.exe -addlist "Z:\<your unpacked map bsp>" "Z:\<your detected_assets.txt file>" "Z:\<your packed map bsp>"
+```
+5. Map file size will probably be stupidly huge, so compress it! Run `bspzip.exe` again like so:
+```
+$ wine bspzip.exe -repack -compress "Z:\<your packed map bsp>"
+```
+
+Your map is now ready for distribution. Zip it along with your map VMF, upload it a file host of your choice and post it in the thread!
