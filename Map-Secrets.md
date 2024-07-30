@@ -47,9 +47,6 @@ One of the old buttons from the previous version has been repurposed for this se
 
 You can only go here once per round.
 
-### The FlutterMissing mare stare number keys
-The soon to come FlutterMissing v2.0 (The Godot Port), it has a secret room with the mare stare, asking you for 5 keys, these are found in different parts of the map. This secret room gives you hints where you can find them. The contents of the room after it are unknown.
-
 ## cp_marebowl_b2c 
 _This is for the updated version, old version had it very different._
 ### Secret 1: Mare milkers ARG part 3: code 1 and Dumpster Glimmer
